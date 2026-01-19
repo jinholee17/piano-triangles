@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflection Similarity Music Grid</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Reflection Similarity Music Grid</h1>
+        
+        <div class="problem-display">
+            <div class="song-selection">
+                <label for="song-select">Select Song:</label>
+                <select id="song-select" class="song-select">
+                    <option value="twinkle">Twinkle Twinkle Little Star</option>
+                </select>
+            </div>
+            <div class="note-bank">
+                <h3>Note Bank</h3>
+                <div id="note-bank-display" class="note-bank-display">
+                    <p class="empty-message">Solve problems to collect notes!</p>
+                </div>
+            </div>
+            <div class="problem-text">
+                <p>Using reflection similarity, determine which note on the top boundary must be struck so that a straight-line path reflects correctly from the starting color to the target color.</p>
+                <p style="margin-top: 10px; font-size: 14px; color: #666;"><strong>Tip:</strong> Click on the note letters (A-G) or color markers to draw triangles and visualize the reflection path.</p>
+            </div>
+            <div class="color-selection">
+                <div class="color-info">
+                    <span class="color-label">Starting Color:</span>
+                    <span id="start-color" class="color-display"></span>
+                </div>
+                <div class="color-info">
+                    <span class="color-label">Target Color:</span>
+                    <span id="target-color" class="color-display"></span>
+                </div>
+            </div>
+        </div>
+
+        <canvas id="geometry-canvas" width="1000" height="600"></canvas>
+
+        <div style="text-align: center; margin: 6px 0;">
+            <button id="clear-drawing-btn" class="clear-drawing-btn">Clear Drawing</button>
+        </div>
+
+        <div class="controls">
+            <div class="note-selection">
+                <p>Select a note:</p>
+                <div class="note-buttons">
+                    <button class="note-btn" data-note="A">A</button>
+                    <button class="note-btn" data-note="B">B</button>
+                    <button class="note-btn" data-note="C">C</button>
+                    <button class="note-btn" data-note="D">D</button>
+                    <button class="note-btn" data-note="E">E</button>
+                    <button class="note-btn" data-note="F">F</button>
+                    <button class="note-btn" data-note="G">G</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="feedback" id="feedback"></div>
+
+        <button id="new-problem-btn" class="new-problem-btn">Next Problem</button>
+    </div>
+
+    <script src="geometry.js"></script>
+    <script src="audio.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
